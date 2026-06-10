@@ -1,3 +1,3 @@
 # Mishko-Art-Scrapper
 
-An image scraper for the mishko Art website
+An image scraper for the Mishko Art website
